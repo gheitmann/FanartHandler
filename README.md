@@ -7,7 +7,7 @@ is AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/FanartHandler-4.0.5.999.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/FanartHandler-4.0.6.0.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 Do not use the online catalogue tile for this plugin: it still offers the old
